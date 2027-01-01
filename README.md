@@ -1,5 +1,6 @@
+</div>
 <h1 style="display:inline-block; vertical-align:middle;">Folia-for-android</h1>
-
+</div>
 
 ## 项目简介
 本软件基于开源项目[folia-major](https://github.com/chthollyphile/folia-major)开发的安卓适配版本，通过Ai完成的项目开发，添加了原项目的核心功能，调用了官方项目相同的后台数据获取方式及扩展资源，并在此基础上做了手机版本的适用性修改，与官方原版有一定出入，未完成按照原有样式设计，如介意请勿下载，安装前请先阅读文章内容
