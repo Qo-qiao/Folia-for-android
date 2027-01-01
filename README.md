@@ -1,5 +1,4 @@
-</div>
-  &nbsp;&nbsp;
+<div align="center">
   <h1 style="display:inline-block; vertical-align:middle;">Folia-for-android</h1>
 </div>
 
